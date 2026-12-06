@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abuelkher3344_del.diwanalislam",
+      "sha256_cert_fingerprints": [
+        "6C:DB:62:BD:0B:5D:9E:73:20:97:D3:A2:04:9C:7F:69:82:02:B5:1E:C4:89:DD:C1:91:8C:C2:83:59:3E:D8:1A"
+      ]
+    }
+  }
+]
