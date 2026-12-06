@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.keystore
+*.jks
+signing-info.txt
+*.apk
+*.aab
+.DS_Store

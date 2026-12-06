@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="sepia"] {
+  --bg-app: #faf6ee;
+  --bg-card: #fffdf8;
+  --bg-elevated: #f3ebdc;
+  --bg-nav: #f6efe1;
+  --text-main: #1f2421;
+  --text-muted: #5c5346;
+  --accent: #065f46;
+  --accent-hover: #044a36;
+  --accent-soft: #e6f3ee;
+  --gold: #b48a3e;
+  --gold-soft: #f5ebd4;
+  --border: #e5dac6;
+  --highlight-gold: rgba(212, 175, 55, 0.28);
+  --highlight-emerald: rgba(16, 185, 129, 0.22);
+  --highlight-rose: rgba(244, 63, 94, 0.18);
+  --highlight-sky: rgba(14, 165, 233, 0.2);
+}
+
+[data-theme="light"] {
+  --bg-app: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --bg-nav: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --accent: #065f46;
+  --accent-hover: #044a36;
+  --accent-soft: #ecfdf5;
+  --gold: #b48a3e;
+  --gold-soft: #fef6e4;
+  --border: #e2e8f0;
+  --highlight-gold: rgba(234, 179, 8, 0.25);
+  --highlight-emerald: rgba(16, 185, 129, 0.2);
+  --highlight-rose: rgba(244, 63, 94, 0.16);
+  --highlight-sky: rgba(14, 165, 233, 0.18);
+}
+
+[data-theme="dark"] {
+  --bg-app: #0b131e;
+  --bg-card: #132030;
+  --bg-elevated: #1a2b40;
+  --bg-nav: #0f1a28;
+  --text-main: #edf2f7;
+  --text-muted: #94a3b8;
+  --accent: #10b981;
+  --accent-hover: #059669;
+  --accent-soft: #0e2e29;
+  --gold: #d4af37;
+  --gold-soft: #2a2415;
+  --border: #20344c;
+  --highlight-gold: rgba(212, 175, 55, 0.24);
+  --highlight-emerald: rgba(16, 185, 129, 0.22);
+  --highlight-rose: rgba(244, 63, 94, 0.22);
+  --highlight-sky: rgba(56, 189, 248, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: 'Cairo', 'Tajawal', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+.font-ui {
+  font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+}
+
+.font-book {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-quran-amiri {
+  font-family: 'Amiri Quran', 'Scheherazade New', 'Amiri', serif;
+}
+
+.font-quran-scheherazade {
+  font-family: 'Scheherazade New', 'Amiri Quran', 'Amiri', serif;
+}
+
+/* Smooth GPU-friendly scrolling without heavy blur/shadow */
+.scroll-area {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  will-change: scroll-position;
+}
+
+.scroll-area::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scroll-area::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-area::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 999px;
+}
+
+.app-surface {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+}
+
+.card-surface {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.elevated-surface {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+}
+
+.nav-surface {
+  background-color: var(--bg-nav);
+  border-color: var(--border);
+}
+
+.ayah-end-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.75em;
+  height: 1.75em;
+  padding: 0 0.25em;
+  margin: 0 0.22em;
+  border-radius: 999px;
+  border: 1.5px solid var(--gold);
+  background-color: var(--gold-soft);
+  color: var(--accent);
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.56em;
+  font-weight: 700;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.active-speaking {
+  background-color: var(--accent-soft);
+  border-right: 4px solid var(--accent);
+  border-radius: 0.75rem;
+}
+
+.hl-gold {
+  background-color: var(--highlight-gold);
+}
+.hl-emerald {
+  background-color: var(--highlight-emerald);
+}
+.hl-rose {
+  background-color: var(--highlight-rose);
+}
+.hl-sky {
+  background-color: var(--highlight-sky);
+}

@@ -1,0 +1,74 @@
+====================================================================
+بيانات متجر Google Play — ديوان الإسلام برو | Diwan Al-Islam Pro
+====================================================================
+
+[الاسم بالعربية - 30 حرفاً كحد أقصى]
+ديوان الإسلام برو — مكتبة شاملة
+
+[الوصف المختصر بالعربية - 80 حرفاً كحد أقصى]
+القرآن العثماني، أمهات التفسير والحديث والفقه والسيرة والتجويد مقروءة ومسموعة.
+
+[الوصف الكامل بالعربية]
+ديوان الإسلام برو (Diwan Al-Islam Pro) هو مكتبتك الإسلامية الشاملة المقروءة والمسموعة بتصميم هادئ مريح للعين وسريع للغاية (60fps) يعمل بذكاء أوفلاين بدون إنترنت.
+
+✦ القرآن الكريم كاملاً بالرسم العثماني الأصيل:
+• المصحف الشريف كاملاً (114 سورة / 30 جزءاً) بخطوط Amiri Quran و Scheherazade New الواضحة.
+• اضغط على أي آية لعرض تفسيرها الفوري من: تفسير ابن كثير، الطبري، خواطر الشيخ الشعراوي، السعدي، والتفسير الميسر.
+• استماع للتلاوة بصوت نخبة من كبار القراء (العفاسي، الحصري، المنشاوي، عبد الباسط) مع تتبع الآية المقروءة تلقائياً.
+
+✦ أرفف أمهات الكتب الإسلامية المفهرسة شجرياً:
+• أمهات التفسير الكبرى: ابن كثير + صحيح ابن كثير، الطبري، خواطر الشعراوي، السعدي، والميسر.
+• الصحاح والحديث الشريف: صحيح البخاري، صحيح مسلم، رياض الصالحين، والأربعون النووية مع الشرح.
+• الفقه والسيرة والأذكار: زاد المعاد لابن القيم، الفقه الميسر، فقه السنة، الملخص الفقهي، الرحيق المختوم، الأذكار للنووي، وحصن المسلم.
+• أحكام التجويد الميسّر: النون الساكنة والتنوين، الميم الساكنة، المدود، القلقلة، ومخارج الحروف مع أمثلة قرآنية صوتية تطبيقية.
+• رف «كتبي الخاصة»: استيراد ملفات PDF و TXT من جهازك وحفظها أوفلاين مع قراءة صوتية ذكية.
+
+✦ تجربة قراءة واستماع احترافية:
+• 3 أوضاع ألوان مريحة للعين: وضع ورق الكتاب الفاخر (Sepia)، الوضع النهاري المشرق، والوضع الليلي العميق.
+• مشغل صوتي مستمر (Mini Player) مع التحكم في السرعة (0.75x - 2x) ومؤقت النوم (15 / 30 / 60 دقيقة) وتظليل الفقرة المقروءة تلقائياً.
+• محرك بحث موسّع مرن (بدون تشكيل) مقسّم للقرآن، التفسير، والأحاديث والكتب.
+• حفظ تلقائي لآخر موضع قراءة، تظليل بالألوان مع ملاحظات شخصية، ومشاركة أي آية أو حديث كبطاقة اقتباس فخمة جاهزة لواتساب ومواقع التواصل.
+
+[الكلمات المفتاحية العربية - ASO]
+القرآن الكريم, المصحف العثماني, تفسير ابن كثير, تفسير الطبري, خواطر الشعراوي, تفسير السعدي, صحيح البخاري, صحيح مسلم, رياض الصالحين, الأربعون النووية, زاد المعاد, الفقه الميسر, الرحيق المختوم, حصن المسلم, أحكام التجويد, مكتبة إسلامية, كتب إسلامية مسموعة, قراءة صوتية أوفلاين
+
+--------------------------------------------------------------------
+
+[App Name - English (max 30 chars)]
+Diwan Al-Islam Pro Library
+
+[Short Description - English (max 80 chars)]
+Uthmani Quran, major Tafsir, Bukhari, Muslim, Fiqh, Seerah & Tajweed audio app.
+
+[Full Description - English]
+Diwan Al-Islam Pro is a comprehensive, ultra-fast (60fps) Islamic reading and audio library designed for calm, distraction-free study — working intelligently offline with On-Demand Caching and IndexedDB.
+
+✦ Complete Uthmani Quran (114 Surahs / 30 Juz):
+• Authentic Amiri Quran & Scheherazade New calligraphy with instant font size & spacing controls.
+• Tap any ayah for instant Tafsir from Ibn Kathir, Al-Tabari, Sheikh Al-Shaarawy, Al-Saadi, and Al-Muyassar.
+• Recitation by renowned reciters (Alafasy, Al-Husary, Al-Minshawi, Abdulbasit) with Follow-Along ayah highlighting.
+
+✦ Curated Islamic Library with Tree Table of Contents:
+• Tafsir Shelf: Ibn Kathir, Al-Tabari, Al-Shaarawy, Al-Saadi, and Al-Muyassar.
+• Hadith Shelf: Sahih Al-Bukhari, Sahih Muslim, Riyad Al-Salihin, and Nawawi's 40 Hadith with commentary.
+• Fiqh, Seerah & Adhkar: Zad Al-Maad, Al-Fiqh Al-Muyassar, Fiqh Al-Sunnah, Al-Raheeq Al-Makhtum, Al-Adhkar, and Hisn Al-Muslim.
+• Tajweed & Quranic Sciences: Clear rules with real audio examples recited by Sheikh Al-Husary.
+• Personal Bookshelf: Import your own PDF or TXT books locally and listen with calm Arabic Follow-Along speech.
+
+✦ Built for Readers & Listeners:
+• 3 Eye-Friendly Themes: Warm Book Sepia, Crisp Light, and Deep Emerald Night.
+• Persistent Mini Audio Player with playback speed (0.75x–2x) and Sleep Timer (15/30/60 min).
+• Unified diacritic-insensitive search across Quran, Tafsir, and Hadith/Books.
+• Smart auto-bookmarks, color highlights, personal notes, and luxury Quote Card PNG export.
+
+[English Keywords - ASO]
+Quran Uthmani, Islamic Library, Tafsir Ibn Kathir, Al-Tabari, Shaarawy, Sahih Bukhari, Sahih Muslim, Riyad Al-Salihin, Fiqh, Seerah, Tajweed audio, offline Islamic books, Muslim library app
+
+[Package ID]
+io.github.abuelkher3344_del.diwanalislam
+
+[Privacy Policy URL]
+https://abuelkher3344-del.github.io/diwan-al-islam/privacy.html
+
+[Live App URL]
+https://abuelkher3344-del.github.io/diwan-al-islam/
