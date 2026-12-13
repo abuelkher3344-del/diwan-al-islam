@@ -385,7 +385,12 @@ export default function App() {
           sleepMinutes={audio.sleepMinutes}
           sleepRemainingSec={audio.sleepRemainingSec}
           setSleepTimer={audio.setSleepTimer}
+          voiceOptions={audio.voiceOptions}
+          selectedVoiceId={audio.selectedVoiceId}
+          onSelectVoice={audio.setSelectedVoiceId}
+          voiceNotice={audio.voiceNotice}
           onTogglePlay={audio.togglePlayPause}
+          onRestart={audio.restartTrack}
           onNext={audio.nextItem}
           onPrev={audio.prevItem}
           onClose={audio.closePlayer}
