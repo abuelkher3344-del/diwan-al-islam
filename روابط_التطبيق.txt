@@ -1,0 +1,12 @@
+﻿لينك الموبايل: https://abuelkher3344-del.github.io/diwan-al-islam/ (جاهز + حزمة Google Play الموقّعة app-release-bundle.aab و app-release-signed.apk)
+لينك الكمبيوتر: https://abuelkher3344-del.github.io/diwan-al-islam/
+لينك التجربة: https://abuelkher3344-del.github.io/diwan-al-islam/ (الرابط المباشر الموحّد)
+
+================================================================================
+بيانات إضافية — ديوان الإسلام برو (Diwan Al-Islam Pro v1.0.0)
+================================================================================
+- مستودع GitHub: https://github.com/abuelkher3344-del/diwan-al-islam
+- سياسة الخصوصية: https://abuelkher3344-del.github.io/diwan-al-islam/privacy.html
+- ملف Digital Asset Links: https://abuelkher3344-del.github.io/diwan-al-islam/.well-known/assetlinks.json
+- معرف الحزمة (Package ID): io.github.abuelkher3344_del.diwanalislam
+- ملف AAB الجاهز لـ Google Play: النشر النهائي والـ AAB\app-release-bundle.aab
