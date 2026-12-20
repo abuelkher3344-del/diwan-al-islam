@@ -15,3 +15,15 @@ secret-codes-and-updates/
 signing-info.txt
 .DS_Store
 Thumbs.db
+
+# Mandatory Secrets & Signing Protection
+*.key
+*signing-info*
+signing/keys/
+*.idsig
+!.env.example
+admin-and-env-info.txt
+مهم_جداً_لا_غنى_عنه/
+التحديثات المستقبلية والباسورد/
+الكلمات السرية ومفاتيح التحديثات المستقبلية/
+ملفات البيئة السرية/
